@@ -1,0 +1,4502 @@
+[
+  {
+    "id": "p001",
+    "name": "Sony Smartwatche Model 1",
+    "slug": "sony-smartwatche-1",
+    "category": "smartwatches",
+    "brand": "Sony",
+    "price": 1118233,
+    "discount": 14,
+    "currency": "NGN",
+    "stock": 90,
+    "rating": 3.5,
+    "reviewsCount": 479,
+    "images": [
+      "https://picsum.photos/seed/1/500/500",
+      "https://picsum.photos/seed/101/500/500"
+    ],
+    "description": "High quality smartwatche from Sony with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "16GB",
+      "storage": "128GB",
+      "battery": "3459mAh"
+    },
+    "variants": [
+      {
+        "color": "Silver",
+        "price": 720930,
+        "stock": 30
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User1",
+        "rating": 5,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p002",
+    "name": "Dell Laptop Model 2",
+    "slug": "dell-laptop-2",
+    "category": "laptops",
+    "brand": "Dell",
+    "price": 1717141,
+    "discount": 20,
+    "currency": "NGN",
+    "stock": 47,
+    "rating": 4.7,
+    "reviewsCount": 117,
+    "images": [
+      "https://picsum.photos/seed/2/500/500",
+      "https://picsum.photos/seed/102/500/500"
+    ],
+    "description": "High quality laptop from Dell with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "4GB",
+      "storage": "64GB",
+      "battery": "4769mAh"
+    },
+    "variants": [
+      {
+        "color": "Blue",
+        "price": 864517,
+        "stock": 5
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User2",
+        "rating": 5,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p003",
+    "name": "HP Smartphone Model 3",
+    "slug": "hp-smartphone-3",
+    "category": "smartphones",
+    "brand": "HP",
+    "price": 173418,
+    "discount": 6,
+    "currency": "NGN",
+    "stock": 12,
+    "rating": 3.8,
+    "reviewsCount": 420,
+    "images": [
+      "https://picsum.photos/seed/3/500/500",
+      "https://picsum.photos/seed/103/500/500"
+    ],
+    "description": "High quality smartphone from HP with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "32GB",
+      "storage": "128GB",
+      "battery": "4503mAh"
+    },
+    "variants": [
+      {
+        "color": "Silver",
+        "price": 236531,
+        "stock": 19
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User3",
+        "rating": 3,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p004",
+    "name": "Samsung Accessorie Model 4",
+    "slug": "samsung-accessorie-4",
+    "category": "accessories",
+    "brand": "Samsung",
+    "price": 1994973,
+    "discount": 7,
+    "currency": "NGN",
+    "stock": 27,
+    "rating": 4.8,
+    "reviewsCount": 358,
+    "images": [
+      "https://picsum.photos/seed/4/500/500",
+      "https://picsum.photos/seed/104/500/500"
+    ],
+    "description": "High quality accessorie from Samsung with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "4GB",
+      "storage": "1024GB",
+      "battery": "2868mAh"
+    },
+    "variants": [
+      {
+        "color": "Blue",
+        "price": 190463,
+        "stock": 9
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User4",
+        "rating": 3,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p005",
+    "name": "Oraimo Headphone Model 5",
+    "slug": "oraimo-headphone-5",
+    "category": "headphones",
+    "brand": "Oraimo",
+    "price": 1947251,
+    "discount": 4,
+    "currency": "NGN",
+    "stock": 5,
+    "rating": 4.7,
+    "reviewsCount": 228,
+    "images": [
+      "https://picsum.photos/seed/5/500/500",
+      "https://picsum.photos/seed/105/500/500"
+    ],
+    "description": "High quality headphone from Oraimo with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "4GB",
+      "storage": "256GB",
+      "battery": "3254mAh"
+    },
+    "variants": [
+      {
+        "color": "Silver",
+        "price": 508517,
+        "stock": 44
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User5",
+        "rating": 4,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p006",
+    "name": "Samsung Smartwatche Model 6",
+    "slug": "samsung-smartwatche-6",
+    "category": "smartwatches",
+    "brand": "Samsung",
+    "price": 759100,
+    "discount": 6,
+    "currency": "NGN",
+    "stock": 38,
+    "rating": 4.3,
+    "reviewsCount": 418,
+    "images": [
+      "https://picsum.photos/seed/6/500/500",
+      "https://picsum.photos/seed/106/500/500"
+    ],
+    "description": "High quality smartwatche from Samsung with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "32GB",
+      "storage": "128GB",
+      "battery": "3420mAh"
+    },
+    "variants": [
+      {
+        "color": "Black",
+        "price": 530883,
+        "stock": 39
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User6",
+        "rating": 4,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p007",
+    "name": "Sony Headphone Model 7",
+    "slug": "sony-headphone-7",
+    "category": "headphones",
+    "brand": "Sony",
+    "price": 829897,
+    "discount": 12,
+    "currency": "NGN",
+    "stock": 61,
+    "rating": 4.4,
+    "reviewsCount": 315,
+    "images": [
+      "https://picsum.photos/seed/7/500/500",
+      "https://picsum.photos/seed/107/500/500"
+    ],
+    "description": "High quality headphone from Sony with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "16GB",
+      "storage": "64GB",
+      "battery": "2102mAh"
+    },
+    "variants": [
+      {
+        "color": "Black",
+        "price": 129433,
+        "stock": 43
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User7",
+        "rating": 5,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p008",
+    "name": "Anker Smartphone Model 8",
+    "slug": "anker-smartphone-8",
+    "category": "smartphones",
+    "brand": "Anker",
+    "price": 1403072,
+    "discount": 16,
+    "currency": "NGN",
+    "stock": 46,
+    "rating": 3.9,
+    "reviewsCount": 58,
+    "images": [
+      "https://picsum.photos/seed/8/500/500",
+      "https://picsum.photos/seed/108/500/500"
+    ],
+    "description": "High quality smartphone from Anker with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "4GB",
+      "storage": "512GB",
+      "battery": "4865mAh"
+    },
+    "variants": [
+      {
+        "color": "Black",
+        "price": 1014588,
+        "stock": 48
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User8",
+        "rating": 3,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p009",
+    "name": "Samsung Accessorie Model 9",
+    "slug": "samsung-accessorie-9",
+    "category": "accessories",
+    "brand": "Samsung",
+    "price": 155408,
+    "discount": 3,
+    "currency": "NGN",
+    "stock": 8,
+    "rating": 4.5,
+    "reviewsCount": 463,
+    "images": [
+      "https://picsum.photos/seed/9/500/500",
+      "https://picsum.photos/seed/109/500/500"
+    ],
+    "description": "High quality accessorie from Samsung with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "32GB",
+      "storage": "64GB",
+      "battery": "2021mAh"
+    },
+    "variants": [
+      {
+        "color": "Black",
+        "price": 1846766,
+        "stock": 15
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User9",
+        "rating": 5,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p010",
+    "name": "Oraimo Headphone Model 10",
+    "slug": "oraimo-headphone-10",
+    "category": "headphones",
+    "brand": "Oraimo",
+    "price": 1110043,
+    "discount": 1,
+    "currency": "NGN",
+    "stock": 30,
+    "rating": 3.7,
+    "reviewsCount": 233,
+    "images": [
+      "https://picsum.photos/seed/10/500/500",
+      "https://picsum.photos/seed/110/500/500"
+    ],
+    "description": "High quality headphone from Oraimo with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "32GB",
+      "storage": "256GB",
+      "battery": "2545mAh"
+    },
+    "variants": [
+      {
+        "color": "Blue",
+        "price": 1063764,
+        "stock": 44
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User10",
+        "rating": 5,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p011",
+    "name": "Dell Headphone Model 11",
+    "slug": "dell-headphone-11",
+    "category": "headphones",
+    "brand": "Dell",
+    "price": 937646,
+    "discount": 10,
+    "currency": "NGN",
+    "stock": 6,
+    "rating": 4.4,
+    "reviewsCount": 352,
+    "images": [
+      "https://picsum.photos/seed/11/500/500",
+      "https://picsum.photos/seed/111/500/500"
+    ],
+    "description": "High quality headphone from Dell with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "16GB",
+      "storage": "64GB",
+      "battery": "4220mAh"
+    },
+    "variants": [
+      {
+        "color": "Blue",
+        "price": 1202368,
+        "stock": 20
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User11",
+        "rating": 5,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p012",
+    "name": "Lenovo Smartwatche Model 12",
+    "slug": "lenovo-smartwatche-12",
+    "category": "smartwatches",
+    "brand": "Lenovo",
+    "price": 1468097,
+    "discount": 18,
+    "currency": "NGN",
+    "stock": 3,
+    "rating": 3.8,
+    "reviewsCount": 220,
+    "images": [
+      "https://picsum.photos/seed/12/500/500",
+      "https://picsum.photos/seed/112/500/500"
+    ],
+    "description": "High quality smartwatche from Lenovo with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "8GB",
+      "storage": "1024GB",
+      "battery": "3978mAh"
+    },
+    "variants": [
+      {
+        "color": "Black",
+        "price": 1255818,
+        "stock": 43
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User12",
+        "rating": 4,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p013",
+    "name": "Apple Headphone Model 13",
+    "slug": "apple-headphone-13",
+    "category": "headphones",
+    "brand": "Apple",
+    "price": 852370,
+    "discount": 18,
+    "currency": "NGN",
+    "stock": 81,
+    "rating": 4.6,
+    "reviewsCount": 144,
+    "images": [
+      "https://picsum.photos/seed/13/500/500",
+      "https://picsum.photos/seed/113/500/500"
+    ],
+    "description": "High quality headphone from Apple with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "4GB",
+      "storage": "64GB",
+      "battery": "5603mAh"
+    },
+    "variants": [
+      {
+        "color": "Blue",
+        "price": 664779,
+        "stock": 11
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User13",
+        "rating": 3,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p014",
+    "name": "Apple Laptop Model 14",
+    "slug": "apple-laptop-14",
+    "category": "laptops",
+    "brand": "Apple",
+    "price": 682609,
+    "discount": 1,
+    "currency": "NGN",
+    "stock": 86,
+    "rating": 4.3,
+    "reviewsCount": 213,
+    "images": [
+      "https://picsum.photos/seed/14/500/500",
+      "https://picsum.photos/seed/114/500/500"
+    ],
+    "description": "High quality laptop from Apple with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "16GB",
+      "storage": "1024GB",
+      "battery": "2413mAh"
+    },
+    "variants": [
+      {
+        "color": "Black",
+        "price": 1083886,
+        "stock": 12
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User14",
+        "rating": 5,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p015",
+    "name": "Anker Laptop Model 15",
+    "slug": "anker-laptop-15",
+    "category": "laptops",
+    "brand": "Anker",
+    "price": 1264200,
+    "discount": 8,
+    "currency": "NGN",
+    "stock": 54,
+    "rating": 4.5,
+    "reviewsCount": 109,
+    "images": [
+      "https://picsum.photos/seed/15/500/500",
+      "https://picsum.photos/seed/115/500/500"
+    ],
+    "description": "High quality laptop from Anker with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "8GB",
+      "storage": "64GB",
+      "battery": "4306mAh"
+    },
+    "variants": [
+      {
+        "color": "Silver",
+        "price": 1485455,
+        "stock": 22
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User15",
+        "rating": 3,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p016",
+    "name": "Samsung Smartphone Model 16",
+    "slug": "samsung-smartphone-16",
+    "category": "smartphones",
+    "brand": "Samsung",
+    "price": 1048974,
+    "discount": 5,
+    "currency": "NGN",
+    "stock": 19,
+    "rating": 3.7,
+    "reviewsCount": 278,
+    "images": [
+      "https://picsum.photos/seed/16/500/500",
+      "https://picsum.photos/seed/116/500/500"
+    ],
+    "description": "High quality smartphone from Samsung with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "16GB",
+      "storage": "128GB",
+      "battery": "5878mAh"
+    },
+    "variants": [
+      {
+        "color": "Blue",
+        "price": 1047982,
+        "stock": 19
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User16",
+        "rating": 4,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p017",
+    "name": "Samsung Smartwatche Model 17",
+    "slug": "samsung-smartwatche-17",
+    "category": "smartwatches",
+    "brand": "Samsung",
+    "price": 1856119,
+    "discount": 0,
+    "currency": "NGN",
+    "stock": 46,
+    "rating": 4.5,
+    "reviewsCount": 359,
+    "images": [
+      "https://picsum.photos/seed/17/500/500",
+      "https://picsum.photos/seed/117/500/500"
+    ],
+    "description": "High quality smartwatche from Samsung with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "4GB",
+      "storage": "512GB",
+      "battery": "3227mAh"
+    },
+    "variants": [
+      {
+        "color": "Blue",
+        "price": 473561,
+        "stock": 33
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User17",
+        "rating": 3,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p018",
+    "name": "HP Smartwatche Model 18",
+    "slug": "hp-smartwatche-18",
+    "category": "smartwatches",
+    "brand": "HP",
+    "price": 1159970,
+    "discount": 15,
+    "currency": "NGN",
+    "stock": 60,
+    "rating": 3.8,
+    "reviewsCount": 432,
+    "images": [
+      "https://picsum.photos/seed/18/500/500",
+      "https://picsum.photos/seed/118/500/500"
+    ],
+    "description": "High quality smartwatche from HP with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "32GB",
+      "storage": "1024GB",
+      "battery": "4931mAh"
+    },
+    "variants": [
+      {
+        "color": "Silver",
+        "price": 510935,
+        "stock": 24
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User18",
+        "rating": 3,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p019",
+    "name": "Dell Smartphone Model 19",
+    "slug": "dell-smartphone-19",
+    "category": "smartphones",
+    "brand": "Dell",
+    "price": 1847589,
+    "discount": 20,
+    "currency": "NGN",
+    "stock": 22,
+    "rating": 4.4,
+    "reviewsCount": 98,
+    "images": [
+      "https://picsum.photos/seed/19/500/500",
+      "https://picsum.photos/seed/119/500/500"
+    ],
+    "description": "High quality smartphone from Dell with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "4GB",
+      "storage": "64GB",
+      "battery": "5125mAh"
+    },
+    "variants": [
+      {
+        "color": "Silver",
+        "price": 313806,
+        "stock": 17
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User19",
+        "rating": 4,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p020",
+    "name": "Apple Smartwatche Model 20",
+    "slug": "apple-smartwatche-20",
+    "category": "smartwatches",
+    "brand": "Apple",
+    "price": 1473154,
+    "discount": 6,
+    "currency": "NGN",
+    "stock": 94,
+    "rating": 4.0,
+    "reviewsCount": 239,
+    "images": [
+      "https://picsum.photos/seed/20/500/500",
+      "https://picsum.photos/seed/120/500/500"
+    ],
+    "description": "High quality smartwatche from Apple with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "32GB",
+      "storage": "256GB",
+      "battery": "5508mAh"
+    },
+    "variants": [
+      {
+        "color": "Silver",
+        "price": 849345,
+        "stock": 44
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User20",
+        "rating": 3,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p021",
+    "name": "Samsung Smartphone Model 21",
+    "slug": "samsung-smartphone-21",
+    "category": "smartphones",
+    "brand": "Samsung",
+    "price": 93629,
+    "discount": 3,
+    "currency": "NGN",
+    "stock": 50,
+    "rating": 3.6,
+    "reviewsCount": 358,
+    "images": [
+      "https://picsum.photos/seed/21/500/500",
+      "https://picsum.photos/seed/121/500/500"
+    ],
+    "description": "High quality smartphone from Samsung with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "8GB",
+      "storage": "256GB",
+      "battery": "3085mAh"
+    },
+    "variants": [
+      {
+        "color": "Blue",
+        "price": 464881,
+        "stock": 32
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User21",
+        "rating": 5,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p022",
+    "name": "Samsung Laptop Model 22",
+    "slug": "samsung-laptop-22",
+    "category": "laptops",
+    "brand": "Samsung",
+    "price": 1667884,
+    "discount": 8,
+    "currency": "NGN",
+    "stock": 15,
+    "rating": 3.7,
+    "reviewsCount": 341,
+    "images": [
+      "https://picsum.photos/seed/22/500/500",
+      "https://picsum.photos/seed/122/500/500"
+    ],
+    "description": "High quality laptop from Samsung with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "8GB",
+      "storage": "256GB",
+      "battery": "5693mAh"
+    },
+    "variants": [
+      {
+        "color": "Silver",
+        "price": 252401,
+        "stock": 36
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User22",
+        "rating": 3,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p023",
+    "name": "Apple Headphone Model 23",
+    "slug": "apple-headphone-23",
+    "category": "headphones",
+    "brand": "Apple",
+    "price": 1031156,
+    "discount": 4,
+    "currency": "NGN",
+    "stock": 44,
+    "rating": 4.8,
+    "reviewsCount": 446,
+    "images": [
+      "https://picsum.photos/seed/23/500/500",
+      "https://picsum.photos/seed/123/500/500"
+    ],
+    "description": "High quality headphone from Apple with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "4GB",
+      "storage": "128GB",
+      "battery": "5957mAh"
+    },
+    "variants": [
+      {
+        "color": "Blue",
+        "price": 1989340,
+        "stock": 16
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User23",
+        "rating": 4,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p024",
+    "name": "Sony Headphone Model 24",
+    "slug": "sony-headphone-24",
+    "category": "headphones",
+    "brand": "Sony",
+    "price": 750602,
+    "discount": 20,
+    "currency": "NGN",
+    "stock": 16,
+    "rating": 3.5,
+    "reviewsCount": 386,
+    "images": [
+      "https://picsum.photos/seed/24/500/500",
+      "https://picsum.photos/seed/124/500/500"
+    ],
+    "description": "High quality headphone from Sony with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "32GB",
+      "storage": "1024GB",
+      "battery": "4065mAh"
+    },
+    "variants": [
+      {
+        "color": "Black",
+        "price": 1126988,
+        "stock": 12
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User24",
+        "rating": 5,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p025",
+    "name": "Apple Laptop Model 25",
+    "slug": "apple-laptop-25",
+    "category": "laptops",
+    "brand": "Apple",
+    "price": 1451899,
+    "discount": 8,
+    "currency": "NGN",
+    "stock": 23,
+    "rating": 4.7,
+    "reviewsCount": 481,
+    "images": [
+      "https://picsum.photos/seed/25/500/500",
+      "https://picsum.photos/seed/125/500/500"
+    ],
+    "description": "High quality laptop from Apple with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "32GB",
+      "storage": "1024GB",
+      "battery": "4242mAh"
+    },
+    "variants": [
+      {
+        "color": "Silver",
+        "price": 1066058,
+        "stock": 2
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User25",
+        "rating": 5,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p026",
+    "name": "HP Smartphone Model 26",
+    "slug": "hp-smartphone-26",
+    "category": "smartphones",
+    "brand": "HP",
+    "price": 1684157,
+    "discount": 16,
+    "currency": "NGN",
+    "stock": 28,
+    "rating": 4.0,
+    "reviewsCount": 164,
+    "images": [
+      "https://picsum.photos/seed/26/500/500",
+      "https://picsum.photos/seed/126/500/500"
+    ],
+    "description": "High quality smartphone from HP with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "4GB",
+      "storage": "1024GB",
+      "battery": "4244mAh"
+    },
+    "variants": [
+      {
+        "color": "Silver",
+        "price": 1737887,
+        "stock": 39
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User26",
+        "rating": 3,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p027",
+    "name": "Anker Headphone Model 27",
+    "slug": "anker-headphone-27",
+    "category": "headphones",
+    "brand": "Anker",
+    "price": 1560857,
+    "discount": 14,
+    "currency": "NGN",
+    "stock": 64,
+    "rating": 4.5,
+    "reviewsCount": 242,
+    "images": [
+      "https://picsum.photos/seed/27/500/500",
+      "https://picsum.photos/seed/127/500/500"
+    ],
+    "description": "High quality headphone from Anker with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "4GB",
+      "storage": "1024GB",
+      "battery": "3397mAh"
+    },
+    "variants": [
+      {
+        "color": "Blue",
+        "price": 1066778,
+        "stock": 21
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User27",
+        "rating": 3,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p028",
+    "name": "HP Smartwatche Model 28",
+    "slug": "hp-smartwatche-28",
+    "category": "smartwatches",
+    "brand": "HP",
+    "price": 157910,
+    "discount": 18,
+    "currency": "NGN",
+    "stock": 86,
+    "rating": 3.6,
+    "reviewsCount": 84,
+    "images": [
+      "https://picsum.photos/seed/28/500/500",
+      "https://picsum.photos/seed/128/500/500"
+    ],
+    "description": "High quality smartwatche from HP with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "32GB",
+      "storage": "256GB",
+      "battery": "4052mAh"
+    },
+    "variants": [
+      {
+        "color": "Silver",
+        "price": 1003204,
+        "stock": 38
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User28",
+        "rating": 5,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p029",
+    "name": "Lenovo Headphone Model 29",
+    "slug": "lenovo-headphone-29",
+    "category": "headphones",
+    "brand": "Lenovo",
+    "price": 1442279,
+    "discount": 20,
+    "currency": "NGN",
+    "stock": 87,
+    "rating": 5.0,
+    "reviewsCount": 65,
+    "images": [
+      "https://picsum.photos/seed/29/500/500",
+      "https://picsum.photos/seed/129/500/500"
+    ],
+    "description": "High quality headphone from Lenovo with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "32GB",
+      "storage": "1024GB",
+      "battery": "5331mAh"
+    },
+    "variants": [
+      {
+        "color": "Blue",
+        "price": 593773,
+        "stock": 11
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User29",
+        "rating": 4,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p030",
+    "name": "Samsung Laptop Model 30",
+    "slug": "samsung-laptop-30",
+    "category": "laptops",
+    "brand": "Samsung",
+    "price": 454547,
+    "discount": 17,
+    "currency": "NGN",
+    "stock": 84,
+    "rating": 3.6,
+    "reviewsCount": 90,
+    "images": [
+      "https://picsum.photos/seed/30/500/500",
+      "https://picsum.photos/seed/130/500/500"
+    ],
+    "description": "High quality laptop from Samsung with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "32GB",
+      "storage": "128GB",
+      "battery": "4687mAh"
+    },
+    "variants": [
+      {
+        "color": "Silver",
+        "price": 732039,
+        "stock": 25
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User30",
+        "rating": 4,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p031",
+    "name": "Dell Smartphone Model 31",
+    "slug": "dell-smartphone-31",
+    "category": "smartphones",
+    "brand": "Dell",
+    "price": 710324,
+    "discount": 12,
+    "currency": "NGN",
+    "stock": 55,
+    "rating": 4.0,
+    "reviewsCount": 430,
+    "images": [
+      "https://picsum.photos/seed/31/500/500",
+      "https://picsum.photos/seed/131/500/500"
+    ],
+    "description": "High quality smartphone from Dell with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "32GB",
+      "storage": "256GB",
+      "battery": "4674mAh"
+    },
+    "variants": [
+      {
+        "color": "Black",
+        "price": 643796,
+        "stock": 47
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User31",
+        "rating": 4,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p032",
+    "name": "Anker Smartwatche Model 32",
+    "slug": "anker-smartwatche-32",
+    "category": "smartwatches",
+    "brand": "Anker",
+    "price": 192246,
+    "discount": 17,
+    "currency": "NGN",
+    "stock": 51,
+    "rating": 4.2,
+    "reviewsCount": 427,
+    "images": [
+      "https://picsum.photos/seed/32/500/500",
+      "https://picsum.photos/seed/132/500/500"
+    ],
+    "description": "High quality smartwatche from Anker with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "32GB",
+      "storage": "64GB",
+      "battery": "2611mAh"
+    },
+    "variants": [
+      {
+        "color": "Blue",
+        "price": 1368798,
+        "stock": 11
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User32",
+        "rating": 3,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p033",
+    "name": "HP Smartwatche Model 33",
+    "slug": "hp-smartwatche-33",
+    "category": "smartwatches",
+    "brand": "HP",
+    "price": 1951390,
+    "discount": 0,
+    "currency": "NGN",
+    "stock": 2,
+    "rating": 4.3,
+    "reviewsCount": 288,
+    "images": [
+      "https://picsum.photos/seed/33/500/500",
+      "https://picsum.photos/seed/133/500/500"
+    ],
+    "description": "High quality smartwatche from HP with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "16GB",
+      "storage": "128GB",
+      "battery": "2370mAh"
+    },
+    "variants": [
+      {
+        "color": "Blue",
+        "price": 1880370,
+        "stock": 42
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User33",
+        "rating": 5,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p034",
+    "name": "Oraimo Headphone Model 34",
+    "slug": "oraimo-headphone-34",
+    "category": "headphones",
+    "brand": "Oraimo",
+    "price": 657882,
+    "discount": 9,
+    "currency": "NGN",
+    "stock": 83,
+    "rating": 4.5,
+    "reviewsCount": 418,
+    "images": [
+      "https://picsum.photos/seed/34/500/500",
+      "https://picsum.photos/seed/134/500/500"
+    ],
+    "description": "High quality headphone from Oraimo with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "32GB",
+      "storage": "128GB",
+      "battery": "2072mAh"
+    },
+    "variants": [
+      {
+        "color": "Silver",
+        "price": 798375,
+        "stock": 24
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User34",
+        "rating": 4,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p035",
+    "name": "Sony Laptop Model 35",
+    "slug": "sony-laptop-35",
+    "category": "laptops",
+    "brand": "Sony",
+    "price": 917811,
+    "discount": 5,
+    "currency": "NGN",
+    "stock": 41,
+    "rating": 4.3,
+    "reviewsCount": 499,
+    "images": [
+      "https://picsum.photos/seed/35/500/500",
+      "https://picsum.photos/seed/135/500/500"
+    ],
+    "description": "High quality laptop from Sony with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "16GB",
+      "storage": "512GB",
+      "battery": "3704mAh"
+    },
+    "variants": [
+      {
+        "color": "Black",
+        "price": 1852846,
+        "stock": 27
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User35",
+        "rating": 4,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p036",
+    "name": "Oraimo Smartwatche Model 36",
+    "slug": "oraimo-smartwatche-36",
+    "category": "smartwatches",
+    "brand": "Oraimo",
+    "price": 1760604,
+    "discount": 9,
+    "currency": "NGN",
+    "stock": 77,
+    "rating": 4.1,
+    "reviewsCount": 469,
+    "images": [
+      "https://picsum.photos/seed/36/500/500",
+      "https://picsum.photos/seed/136/500/500"
+    ],
+    "description": "High quality smartwatche from Oraimo with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "4GB",
+      "storage": "64GB",
+      "battery": "4939mAh"
+    },
+    "variants": [
+      {
+        "color": "Black",
+        "price": 1810036,
+        "stock": 20
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User36",
+        "rating": 5,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p037",
+    "name": "Apple Smartphone Model 37",
+    "slug": "apple-smartphone-37",
+    "category": "smartphones",
+    "brand": "Apple",
+    "price": 1478568,
+    "discount": 19,
+    "currency": "NGN",
+    "stock": 89,
+    "rating": 4.0,
+    "reviewsCount": 305,
+    "images": [
+      "https://picsum.photos/seed/37/500/500",
+      "https://picsum.photos/seed/137/500/500"
+    ],
+    "description": "High quality smartphone from Apple with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "4GB",
+      "storage": "256GB",
+      "battery": "5134mAh"
+    },
+    "variants": [
+      {
+        "color": "Silver",
+        "price": 1472417,
+        "stock": 46
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User37",
+        "rating": 3,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p038",
+    "name": "Dell Accessorie Model 38",
+    "slug": "dell-accessorie-38",
+    "category": "accessories",
+    "brand": "Dell",
+    "price": 642114,
+    "discount": 7,
+    "currency": "NGN",
+    "stock": 56,
+    "rating": 3.8,
+    "reviewsCount": 269,
+    "images": [
+      "https://picsum.photos/seed/38/500/500",
+      "https://picsum.photos/seed/138/500/500"
+    ],
+    "description": "High quality accessorie from Dell with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "4GB",
+      "storage": "128GB",
+      "battery": "4316mAh"
+    },
+    "variants": [
+      {
+        "color": "Silver",
+        "price": 1130064,
+        "stock": 21
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User38",
+        "rating": 3,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p039",
+    "name": "Anker Headphone Model 39",
+    "slug": "anker-headphone-39",
+    "category": "headphones",
+    "brand": "Anker",
+    "price": 148507,
+    "discount": 7,
+    "currency": "NGN",
+    "stock": 92,
+    "rating": 4.7,
+    "reviewsCount": 262,
+    "images": [
+      "https://picsum.photos/seed/39/500/500",
+      "https://picsum.photos/seed/139/500/500"
+    ],
+    "description": "High quality headphone from Anker with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "16GB",
+      "storage": "256GB",
+      "battery": "3068mAh"
+    },
+    "variants": [
+      {
+        "color": "Black",
+        "price": 1054061,
+        "stock": 36
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User39",
+        "rating": 3,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p040",
+    "name": "HP Smartwatche Model 40",
+    "slug": "hp-smartwatche-40",
+    "category": "smartwatches",
+    "brand": "HP",
+    "price": 380233,
+    "discount": 3,
+    "currency": "NGN",
+    "stock": 30,
+    "rating": 4.0,
+    "reviewsCount": 419,
+    "images": [
+      "https://picsum.photos/seed/40/500/500",
+      "https://picsum.photos/seed/140/500/500"
+    ],
+    "description": "High quality smartwatche from HP with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "4GB",
+      "storage": "1024GB",
+      "battery": "2950mAh"
+    },
+    "variants": [
+      {
+        "color": "Black",
+        "price": 923272,
+        "stock": 24
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User40",
+        "rating": 4,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p041",
+    "name": "Lenovo Laptop Model 41",
+    "slug": "lenovo-laptop-41",
+    "category": "laptops",
+    "brand": "Lenovo",
+    "price": 1852250,
+    "discount": 9,
+    "currency": "NGN",
+    "stock": 60,
+    "rating": 4.9,
+    "reviewsCount": 316,
+    "images": [
+      "https://picsum.photos/seed/41/500/500",
+      "https://picsum.photos/seed/141/500/500"
+    ],
+    "description": "High quality laptop from Lenovo with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "16GB",
+      "storage": "128GB",
+      "battery": "4111mAh"
+    },
+    "variants": [
+      {
+        "color": "Blue",
+        "price": 926055,
+        "stock": 44
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User41",
+        "rating": 3,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p042",
+    "name": "Apple Headphone Model 42",
+    "slug": "apple-headphone-42",
+    "category": "headphones",
+    "brand": "Apple",
+    "price": 1461149,
+    "discount": 19,
+    "currency": "NGN",
+    "stock": 43,
+    "rating": 4.2,
+    "reviewsCount": 146,
+    "images": [
+      "https://picsum.photos/seed/42/500/500",
+      "https://picsum.photos/seed/142/500/500"
+    ],
+    "description": "High quality headphone from Apple with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "32GB",
+      "storage": "1024GB",
+      "battery": "2289mAh"
+    },
+    "variants": [
+      {
+        "color": "Silver",
+        "price": 236460,
+        "stock": 10
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User42",
+        "rating": 3,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p043",
+    "name": "Apple Laptop Model 43",
+    "slug": "apple-laptop-43",
+    "category": "laptops",
+    "brand": "Apple",
+    "price": 78241,
+    "discount": 11,
+    "currency": "NGN",
+    "stock": 78,
+    "rating": 4.4,
+    "reviewsCount": 423,
+    "images": [
+      "https://picsum.photos/seed/43/500/500",
+      "https://picsum.photos/seed/143/500/500"
+    ],
+    "description": "High quality laptop from Apple with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "32GB",
+      "storage": "1024GB",
+      "battery": "2084mAh"
+    },
+    "variants": [
+      {
+        "color": "Black",
+        "price": 454565,
+        "stock": 2
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User43",
+        "rating": 3,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p044",
+    "name": "Dell Smartwatche Model 44",
+    "slug": "dell-smartwatche-44",
+    "category": "smartwatches",
+    "brand": "Dell",
+    "price": 1020172,
+    "discount": 18,
+    "currency": "NGN",
+    "stock": 91,
+    "rating": 3.5,
+    "reviewsCount": 313,
+    "images": [
+      "https://picsum.photos/seed/44/500/500",
+      "https://picsum.photos/seed/144/500/500"
+    ],
+    "description": "High quality smartwatche from Dell with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "4GB",
+      "storage": "64GB",
+      "battery": "2848mAh"
+    },
+    "variants": [
+      {
+        "color": "Blue",
+        "price": 1588912,
+        "stock": 0
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User44",
+        "rating": 3,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p045",
+    "name": "Sony Headphone Model 45",
+    "slug": "sony-headphone-45",
+    "category": "headphones",
+    "brand": "Sony",
+    "price": 647627,
+    "discount": 9,
+    "currency": "NGN",
+    "stock": 76,
+    "rating": 4.0,
+    "reviewsCount": 273,
+    "images": [
+      "https://picsum.photos/seed/45/500/500",
+      "https://picsum.photos/seed/145/500/500"
+    ],
+    "description": "High quality headphone from Sony with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "4GB",
+      "storage": "256GB",
+      "battery": "3119mAh"
+    },
+    "variants": [
+      {
+        "color": "Blue",
+        "price": 914322,
+        "stock": 0
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User45",
+        "rating": 4,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p046",
+    "name": "HP Smartphone Model 46",
+    "slug": "hp-smartphone-46",
+    "category": "smartphones",
+    "brand": "HP",
+    "price": 719129,
+    "discount": 7,
+    "currency": "NGN",
+    "stock": 60,
+    "rating": 4.2,
+    "reviewsCount": 267,
+    "images": [
+      "https://picsum.photos/seed/46/500/500",
+      "https://picsum.photos/seed/146/500/500"
+    ],
+    "description": "High quality smartphone from HP with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "32GB",
+      "storage": "64GB",
+      "battery": "2003mAh"
+    },
+    "variants": [
+      {
+        "color": "Silver",
+        "price": 1086427,
+        "stock": 40
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User46",
+        "rating": 5,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p047",
+    "name": "Sony Smartwatche Model 47",
+    "slug": "sony-smartwatche-47",
+    "category": "smartwatches",
+    "brand": "Sony",
+    "price": 1393704,
+    "discount": 4,
+    "currency": "NGN",
+    "stock": 28,
+    "rating": 4.8,
+    "reviewsCount": 224,
+    "images": [
+      "https://picsum.photos/seed/47/500/500",
+      "https://picsum.photos/seed/147/500/500"
+    ],
+    "description": "High quality smartwatche from Sony with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "8GB",
+      "storage": "128GB",
+      "battery": "5720mAh"
+    },
+    "variants": [
+      {
+        "color": "Silver",
+        "price": 1748373,
+        "stock": 24
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User47",
+        "rating": 5,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p048",
+    "name": "Apple Accessorie Model 48",
+    "slug": "apple-accessorie-48",
+    "category": "accessories",
+    "brand": "Apple",
+    "price": 568768,
+    "discount": 7,
+    "currency": "NGN",
+    "stock": 2,
+    "rating": 4.0,
+    "reviewsCount": 316,
+    "images": [
+      "https://picsum.photos/seed/48/500/500",
+      "https://picsum.photos/seed/148/500/500"
+    ],
+    "description": "High quality accessorie from Apple with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "32GB",
+      "storage": "512GB",
+      "battery": "4517mAh"
+    },
+    "variants": [
+      {
+        "color": "Silver",
+        "price": 1103007,
+        "stock": 24
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User48",
+        "rating": 5,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p049",
+    "name": "Dell Accessorie Model 49",
+    "slug": "dell-accessorie-49",
+    "category": "accessories",
+    "brand": "Dell",
+    "price": 142513,
+    "discount": 8,
+    "currency": "NGN",
+    "stock": 32,
+    "rating": 4.4,
+    "reviewsCount": 130,
+    "images": [
+      "https://picsum.photos/seed/49/500/500",
+      "https://picsum.photos/seed/149/500/500"
+    ],
+    "description": "High quality accessorie from Dell with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "4GB",
+      "storage": "64GB",
+      "battery": "3765mAh"
+    },
+    "variants": [
+      {
+        "color": "Silver",
+        "price": 830666,
+        "stock": 23
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User49",
+        "rating": 5,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p050",
+    "name": "Oraimo Laptop Model 50",
+    "slug": "oraimo-laptop-50",
+    "category": "laptops",
+    "brand": "Oraimo",
+    "price": 70491,
+    "discount": 9,
+    "currency": "NGN",
+    "stock": 32,
+    "rating": 4.5,
+    "reviewsCount": 340,
+    "images": [
+      "https://picsum.photos/seed/50/500/500",
+      "https://picsum.photos/seed/150/500/500"
+    ],
+    "description": "High quality laptop from Oraimo with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "8GB",
+      "storage": "512GB",
+      "battery": "3180mAh"
+    },
+    "variants": [
+      {
+        "color": "Blue",
+        "price": 1233210,
+        "stock": 29
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User50",
+        "rating": 3,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p051",
+    "name": "Samsung Headphone Model 51",
+    "slug": "samsung-headphone-51",
+    "category": "headphones",
+    "brand": "Samsung",
+    "price": 85527,
+    "discount": 14,
+    "currency": "NGN",
+    "stock": 92,
+    "rating": 4.8,
+    "reviewsCount": 85,
+    "images": [
+      "https://picsum.photos/seed/51/500/500",
+      "https://picsum.photos/seed/151/500/500"
+    ],
+    "description": "High quality headphone from Samsung with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "16GB",
+      "storage": "64GB",
+      "battery": "2417mAh"
+    },
+    "variants": [
+      {
+        "color": "Blue",
+        "price": 700355,
+        "stock": 30
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User51",
+        "rating": 4,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p052",
+    "name": "Oraimo Accessorie Model 52",
+    "slug": "oraimo-accessorie-52",
+    "category": "accessories",
+    "brand": "Oraimo",
+    "price": 562877,
+    "discount": 10,
+    "currency": "NGN",
+    "stock": 49,
+    "rating": 4.3,
+    "reviewsCount": 242,
+    "images": [
+      "https://picsum.photos/seed/52/500/500",
+      "https://picsum.photos/seed/152/500/500"
+    ],
+    "description": "High quality accessorie from Oraimo with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "8GB",
+      "storage": "512GB",
+      "battery": "3298mAh"
+    },
+    "variants": [
+      {
+        "color": "Silver",
+        "price": 1328071,
+        "stock": 8
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User52",
+        "rating": 5,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p053",
+    "name": "Oraimo Smartwatche Model 53",
+    "slug": "oraimo-smartwatche-53",
+    "category": "smartwatches",
+    "brand": "Oraimo",
+    "price": 1654093,
+    "discount": 7,
+    "currency": "NGN",
+    "stock": 32,
+    "rating": 3.8,
+    "reviewsCount": 337,
+    "images": [
+      "https://picsum.photos/seed/53/500/500",
+      "https://picsum.photos/seed/153/500/500"
+    ],
+    "description": "High quality smartwatche from Oraimo with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "16GB",
+      "storage": "64GB",
+      "battery": "3179mAh"
+    },
+    "variants": [
+      {
+        "color": "Silver",
+        "price": 592522,
+        "stock": 10
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User53",
+        "rating": 5,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p054",
+    "name": "Samsung Headphone Model 54",
+    "slug": "samsung-headphone-54",
+    "category": "headphones",
+    "brand": "Samsung",
+    "price": 1908486,
+    "discount": 2,
+    "currency": "NGN",
+    "stock": 53,
+    "rating": 3.6,
+    "reviewsCount": 188,
+    "images": [
+      "https://picsum.photos/seed/54/500/500",
+      "https://picsum.photos/seed/154/500/500"
+    ],
+    "description": "High quality headphone from Samsung with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "4GB",
+      "storage": "256GB",
+      "battery": "2581mAh"
+    },
+    "variants": [
+      {
+        "color": "Blue",
+        "price": 250604,
+        "stock": 9
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User54",
+        "rating": 5,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p055",
+    "name": "Sony Laptop Model 55",
+    "slug": "sony-laptop-55",
+    "category": "laptops",
+    "brand": "Sony",
+    "price": 1578144,
+    "discount": 6,
+    "currency": "NGN",
+    "stock": 88,
+    "rating": 3.7,
+    "reviewsCount": 395,
+    "images": [
+      "https://picsum.photos/seed/55/500/500",
+      "https://picsum.photos/seed/155/500/500"
+    ],
+    "description": "High quality laptop from Sony with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "8GB",
+      "storage": "64GB",
+      "battery": "4374mAh"
+    },
+    "variants": [
+      {
+        "color": "Blue",
+        "price": 1981580,
+        "stock": 0
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User55",
+        "rating": 4,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p056",
+    "name": "Oraimo Accessorie Model 56",
+    "slug": "oraimo-accessorie-56",
+    "category": "accessories",
+    "brand": "Oraimo",
+    "price": 791748,
+    "discount": 3,
+    "currency": "NGN",
+    "stock": 80,
+    "rating": 5.0,
+    "reviewsCount": 25,
+    "images": [
+      "https://picsum.photos/seed/56/500/500",
+      "https://picsum.photos/seed/156/500/500"
+    ],
+    "description": "High quality accessorie from Oraimo with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "16GB",
+      "storage": "128GB",
+      "battery": "5237mAh"
+    },
+    "variants": [
+      {
+        "color": "Blue",
+        "price": 1824199,
+        "stock": 4
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User56",
+        "rating": 3,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p057",
+    "name": "HP Laptop Model 57",
+    "slug": "hp-laptop-57",
+    "category": "laptops",
+    "brand": "HP",
+    "price": 1323477,
+    "discount": 0,
+    "currency": "NGN",
+    "stock": 69,
+    "rating": 4.9,
+    "reviewsCount": 59,
+    "images": [
+      "https://picsum.photos/seed/57/500/500",
+      "https://picsum.photos/seed/157/500/500"
+    ],
+    "description": "High quality laptop from HP with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "32GB",
+      "storage": "256GB",
+      "battery": "5607mAh"
+    },
+    "variants": [
+      {
+        "color": "Black",
+        "price": 1904060,
+        "stock": 2
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User57",
+        "rating": 3,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p058",
+    "name": "Sony Headphone Model 58",
+    "slug": "sony-headphone-58",
+    "category": "headphones",
+    "brand": "Sony",
+    "price": 264577,
+    "discount": 12,
+    "currency": "NGN",
+    "stock": 65,
+    "rating": 4.1,
+    "reviewsCount": 448,
+    "images": [
+      "https://picsum.photos/seed/58/500/500",
+      "https://picsum.photos/seed/158/500/500"
+    ],
+    "description": "High quality headphone from Sony with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "8GB",
+      "storage": "128GB",
+      "battery": "2295mAh"
+    },
+    "variants": [
+      {
+        "color": "Blue",
+        "price": 767550,
+        "stock": 31
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User58",
+        "rating": 3,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p059",
+    "name": "HP Headphone Model 59",
+    "slug": "hp-headphone-59",
+    "category": "headphones",
+    "brand": "HP",
+    "price": 1965662,
+    "discount": 18,
+    "currency": "NGN",
+    "stock": 28,
+    "rating": 4.4,
+    "reviewsCount": 467,
+    "images": [
+      "https://picsum.photos/seed/59/500/500",
+      "https://picsum.photos/seed/159/500/500"
+    ],
+    "description": "High quality headphone from HP with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "32GB",
+      "storage": "512GB",
+      "battery": "2504mAh"
+    },
+    "variants": [
+      {
+        "color": "Blue",
+        "price": 1073466,
+        "stock": 1
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User59",
+        "rating": 5,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p060",
+    "name": "Samsung Accessorie Model 60",
+    "slug": "samsung-accessorie-60",
+    "category": "accessories",
+    "brand": "Samsung",
+    "price": 1943305,
+    "discount": 10,
+    "currency": "NGN",
+    "stock": 54,
+    "rating": 5.0,
+    "reviewsCount": 113,
+    "images": [
+      "https://picsum.photos/seed/60/500/500",
+      "https://picsum.photos/seed/160/500/500"
+    ],
+    "description": "High quality accessorie from Samsung with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "32GB",
+      "storage": "512GB",
+      "battery": "5327mAh"
+    },
+    "variants": [
+      {
+        "color": "Blue",
+        "price": 430456,
+        "stock": 45
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User60",
+        "rating": 3,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p061",
+    "name": "Oraimo Headphone Model 61",
+    "slug": "oraimo-headphone-61",
+    "category": "headphones",
+    "brand": "Oraimo",
+    "price": 1885941,
+    "discount": 4,
+    "currency": "NGN",
+    "stock": 68,
+    "rating": 4.3,
+    "reviewsCount": 28,
+    "images": [
+      "https://picsum.photos/seed/61/500/500",
+      "https://picsum.photos/seed/161/500/500"
+    ],
+    "description": "High quality headphone from Oraimo with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "4GB",
+      "storage": "512GB",
+      "battery": "5084mAh"
+    },
+    "variants": [
+      {
+        "color": "Silver",
+        "price": 1403186,
+        "stock": 38
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User61",
+        "rating": 5,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p062",
+    "name": "Samsung Accessorie Model 62",
+    "slug": "samsung-accessorie-62",
+    "category": "accessories",
+    "brand": "Samsung",
+    "price": 1014909,
+    "discount": 6,
+    "currency": "NGN",
+    "stock": 52,
+    "rating": 3.6,
+    "reviewsCount": 312,
+    "images": [
+      "https://picsum.photos/seed/62/500/500",
+      "https://picsum.photos/seed/162/500/500"
+    ],
+    "description": "High quality accessorie from Samsung with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "16GB",
+      "storage": "512GB",
+      "battery": "5629mAh"
+    },
+    "variants": [
+      {
+        "color": "Black",
+        "price": 1439139,
+        "stock": 43
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User62",
+        "rating": 5,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p063",
+    "name": "Samsung Accessorie Model 63",
+    "slug": "samsung-accessorie-63",
+    "category": "accessories",
+    "brand": "Samsung",
+    "price": 1959307,
+    "discount": 19,
+    "currency": "NGN",
+    "stock": 18,
+    "rating": 5.0,
+    "reviewsCount": 77,
+    "images": [
+      "https://picsum.photos/seed/63/500/500",
+      "https://picsum.photos/seed/163/500/500"
+    ],
+    "description": "High quality accessorie from Samsung with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "32GB",
+      "storage": "64GB",
+      "battery": "5768mAh"
+    },
+    "variants": [
+      {
+        "color": "Silver",
+        "price": 1240831,
+        "stock": 21
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User63",
+        "rating": 4,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p064",
+    "name": "Sony Accessorie Model 64",
+    "slug": "sony-accessorie-64",
+    "category": "accessories",
+    "brand": "Sony",
+    "price": 228273,
+    "discount": 0,
+    "currency": "NGN",
+    "stock": 72,
+    "rating": 3.9,
+    "reviewsCount": 423,
+    "images": [
+      "https://picsum.photos/seed/64/500/500",
+      "https://picsum.photos/seed/164/500/500"
+    ],
+    "description": "High quality accessorie from Sony with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "16GB",
+      "storage": "128GB",
+      "battery": "3512mAh"
+    },
+    "variants": [
+      {
+        "color": "Black",
+        "price": 125091,
+        "stock": 42
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User64",
+        "rating": 4,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p065",
+    "name": "Dell Accessorie Model 65",
+    "slug": "dell-accessorie-65",
+    "category": "accessories",
+    "brand": "Dell",
+    "price": 82604,
+    "discount": 6,
+    "currency": "NGN",
+    "stock": 25,
+    "rating": 3.8,
+    "reviewsCount": 161,
+    "images": [
+      "https://picsum.photos/seed/65/500/500",
+      "https://picsum.photos/seed/165/500/500"
+    ],
+    "description": "High quality accessorie from Dell with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "8GB",
+      "storage": "256GB",
+      "battery": "4688mAh"
+    },
+    "variants": [
+      {
+        "color": "Blue",
+        "price": 368943,
+        "stock": 36
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User65",
+        "rating": 3,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p066",
+    "name": "Dell Headphone Model 66",
+    "slug": "dell-headphone-66",
+    "category": "headphones",
+    "brand": "Dell",
+    "price": 212305,
+    "discount": 14,
+    "currency": "NGN",
+    "stock": 26,
+    "rating": 4.4,
+    "reviewsCount": 411,
+    "images": [
+      "https://picsum.photos/seed/66/500/500",
+      "https://picsum.photos/seed/166/500/500"
+    ],
+    "description": "High quality headphone from Dell with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "16GB",
+      "storage": "1024GB",
+      "battery": "2139mAh"
+    },
+    "variants": [
+      {
+        "color": "Blue",
+        "price": 824283,
+        "stock": 37
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User66",
+        "rating": 5,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p067",
+    "name": "Lenovo Accessorie Model 67",
+    "slug": "lenovo-accessorie-67",
+    "category": "accessories",
+    "brand": "Lenovo",
+    "price": 849193,
+    "discount": 5,
+    "currency": "NGN",
+    "stock": 8,
+    "rating": 4.3,
+    "reviewsCount": 178,
+    "images": [
+      "https://picsum.photos/seed/67/500/500",
+      "https://picsum.photos/seed/167/500/500"
+    ],
+    "description": "High quality accessorie from Lenovo with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "32GB",
+      "storage": "512GB",
+      "battery": "4733mAh"
+    },
+    "variants": [
+      {
+        "color": "Black",
+        "price": 278868,
+        "stock": 37
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User67",
+        "rating": 3,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p068",
+    "name": "HP Laptop Model 68",
+    "slug": "hp-laptop-68",
+    "category": "laptops",
+    "brand": "HP",
+    "price": 240216,
+    "discount": 5,
+    "currency": "NGN",
+    "stock": 32,
+    "rating": 4.8,
+    "reviewsCount": 342,
+    "images": [
+      "https://picsum.photos/seed/68/500/500",
+      "https://picsum.photos/seed/168/500/500"
+    ],
+    "description": "High quality laptop from HP with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "32GB",
+      "storage": "256GB",
+      "battery": "4999mAh"
+    },
+    "variants": [
+      {
+        "color": "Silver",
+        "price": 383838,
+        "stock": 12
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User68",
+        "rating": 4,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p069",
+    "name": "Sony Smartwatche Model 69",
+    "slug": "sony-smartwatche-69",
+    "category": "smartwatches",
+    "brand": "Sony",
+    "price": 73225,
+    "discount": 19,
+    "currency": "NGN",
+    "stock": 29,
+    "rating": 3.6,
+    "reviewsCount": 146,
+    "images": [
+      "https://picsum.photos/seed/69/500/500",
+      "https://picsum.photos/seed/169/500/500"
+    ],
+    "description": "High quality smartwatche from Sony with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "4GB",
+      "storage": "128GB",
+      "battery": "2749mAh"
+    },
+    "variants": [
+      {
+        "color": "Black",
+        "price": 1289659,
+        "stock": 21
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User69",
+        "rating": 4,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p070",
+    "name": "Anker Smartwatche Model 70",
+    "slug": "anker-smartwatche-70",
+    "category": "smartwatches",
+    "brand": "Anker",
+    "price": 1218151,
+    "discount": 20,
+    "currency": "NGN",
+    "stock": 57,
+    "rating": 4.2,
+    "reviewsCount": 207,
+    "images": [
+      "https://picsum.photos/seed/70/500/500",
+      "https://picsum.photos/seed/170/500/500"
+    ],
+    "description": "High quality smartwatche from Anker with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "4GB",
+      "storage": "1024GB",
+      "battery": "5519mAh"
+    },
+    "variants": [
+      {
+        "color": "Black",
+        "price": 1695618,
+        "stock": 49
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User70",
+        "rating": 5,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p071",
+    "name": "Apple Headphone Model 71",
+    "slug": "apple-headphone-71",
+    "category": "headphones",
+    "brand": "Apple",
+    "price": 1890228,
+    "discount": 3,
+    "currency": "NGN",
+    "stock": 98,
+    "rating": 4.5,
+    "reviewsCount": 398,
+    "images": [
+      "https://picsum.photos/seed/71/500/500",
+      "https://picsum.photos/seed/171/500/500"
+    ],
+    "description": "High quality headphone from Apple with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "16GB",
+      "storage": "128GB",
+      "battery": "2149mAh"
+    },
+    "variants": [
+      {
+        "color": "Blue",
+        "price": 1357148,
+        "stock": 10
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User71",
+        "rating": 3,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p072",
+    "name": "Anker Smartwatche Model 72",
+    "slug": "anker-smartwatche-72",
+    "category": "smartwatches",
+    "brand": "Anker",
+    "price": 1020379,
+    "discount": 1,
+    "currency": "NGN",
+    "stock": 29,
+    "rating": 4.8,
+    "reviewsCount": 198,
+    "images": [
+      "https://picsum.photos/seed/72/500/500",
+      "https://picsum.photos/seed/172/500/500"
+    ],
+    "description": "High quality smartwatche from Anker with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "8GB",
+      "storage": "1024GB",
+      "battery": "4290mAh"
+    },
+    "variants": [
+      {
+        "color": "Silver",
+        "price": 407436,
+        "stock": 3
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User72",
+        "rating": 5,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p073",
+    "name": "HP Accessorie Model 73",
+    "slug": "hp-accessorie-73",
+    "category": "accessories",
+    "brand": "HP",
+    "price": 481536,
+    "discount": 13,
+    "currency": "NGN",
+    "stock": 51,
+    "rating": 4.2,
+    "reviewsCount": 271,
+    "images": [
+      "https://picsum.photos/seed/73/500/500",
+      "https://picsum.photos/seed/173/500/500"
+    ],
+    "description": "High quality accessorie from HP with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "4GB",
+      "storage": "256GB",
+      "battery": "2619mAh"
+    },
+    "variants": [
+      {
+        "color": "Blue",
+        "price": 1735197,
+        "stock": 43
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User73",
+        "rating": 4,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p074",
+    "name": "HP Laptop Model 74",
+    "slug": "hp-laptop-74",
+    "category": "laptops",
+    "brand": "HP",
+    "price": 892011,
+    "discount": 14,
+    "currency": "NGN",
+    "stock": 14,
+    "rating": 4.3,
+    "reviewsCount": 303,
+    "images": [
+      "https://picsum.photos/seed/74/500/500",
+      "https://picsum.photos/seed/174/500/500"
+    ],
+    "description": "High quality laptop from HP with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "8GB",
+      "storage": "512GB",
+      "battery": "5609mAh"
+    },
+    "variants": [
+      {
+        "color": "Blue",
+        "price": 102316,
+        "stock": 8
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User74",
+        "rating": 4,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p075",
+    "name": "HP Smartphone Model 75",
+    "slug": "hp-smartphone-75",
+    "category": "smartphones",
+    "brand": "HP",
+    "price": 1158963,
+    "discount": 15,
+    "currency": "NGN",
+    "stock": 76,
+    "rating": 4.7,
+    "reviewsCount": 234,
+    "images": [
+      "https://picsum.photos/seed/75/500/500",
+      "https://picsum.photos/seed/175/500/500"
+    ],
+    "description": "High quality smartphone from HP with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "8GB",
+      "storage": "512GB",
+      "battery": "4692mAh"
+    },
+    "variants": [
+      {
+        "color": "Blue",
+        "price": 77968,
+        "stock": 22
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User75",
+        "rating": 5,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p076",
+    "name": "Anker Smartwatche Model 76",
+    "slug": "anker-smartwatche-76",
+    "category": "smartwatches",
+    "brand": "Anker",
+    "price": 1105994,
+    "discount": 7,
+    "currency": "NGN",
+    "stock": 77,
+    "rating": 3.8,
+    "reviewsCount": 217,
+    "images": [
+      "https://picsum.photos/seed/76/500/500",
+      "https://picsum.photos/seed/176/500/500"
+    ],
+    "description": "High quality smartwatche from Anker with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "16GB",
+      "storage": "512GB",
+      "battery": "2713mAh"
+    },
+    "variants": [
+      {
+        "color": "Black",
+        "price": 1749416,
+        "stock": 24
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User76",
+        "rating": 4,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p077",
+    "name": "Oraimo Headphone Model 77",
+    "slug": "oraimo-headphone-77",
+    "category": "headphones",
+    "brand": "Oraimo",
+    "price": 1098081,
+    "discount": 4,
+    "currency": "NGN",
+    "stock": 91,
+    "rating": 4.9,
+    "reviewsCount": 459,
+    "images": [
+      "https://picsum.photos/seed/77/500/500",
+      "https://picsum.photos/seed/177/500/500"
+    ],
+    "description": "High quality headphone from Oraimo with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "8GB",
+      "storage": "128GB",
+      "battery": "3393mAh"
+    },
+    "variants": [
+      {
+        "color": "Black",
+        "price": 109774,
+        "stock": 29
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User77",
+        "rating": 4,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p078",
+    "name": "Oraimo Accessorie Model 78",
+    "slug": "oraimo-accessorie-78",
+    "category": "accessories",
+    "brand": "Oraimo",
+    "price": 227788,
+    "discount": 17,
+    "currency": "NGN",
+    "stock": 0,
+    "rating": 4.6,
+    "reviewsCount": 187,
+    "images": [
+      "https://picsum.photos/seed/78/500/500",
+      "https://picsum.photos/seed/178/500/500"
+    ],
+    "description": "High quality accessorie from Oraimo with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "32GB",
+      "storage": "1024GB",
+      "battery": "5353mAh"
+    },
+    "variants": [
+      {
+        "color": "Black",
+        "price": 487122,
+        "stock": 35
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User78",
+        "rating": 5,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p079",
+    "name": "Apple Accessorie Model 79",
+    "slug": "apple-accessorie-79",
+    "category": "accessories",
+    "brand": "Apple",
+    "price": 1378837,
+    "discount": 3,
+    "currency": "NGN",
+    "stock": 88,
+    "rating": 4.6,
+    "reviewsCount": 67,
+    "images": [
+      "https://picsum.photos/seed/79/500/500",
+      "https://picsum.photos/seed/179/500/500"
+    ],
+    "description": "High quality accessorie from Apple with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "16GB",
+      "storage": "1024GB",
+      "battery": "3834mAh"
+    },
+    "variants": [
+      {
+        "color": "Blue",
+        "price": 1218304,
+        "stock": 48
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User79",
+        "rating": 5,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p080",
+    "name": "Anker Accessorie Model 80",
+    "slug": "anker-accessorie-80",
+    "category": "accessories",
+    "brand": "Anker",
+    "price": 1650242,
+    "discount": 1,
+    "currency": "NGN",
+    "stock": 32,
+    "rating": 4.5,
+    "reviewsCount": 204,
+    "images": [
+      "https://picsum.photos/seed/80/500/500",
+      "https://picsum.photos/seed/180/500/500"
+    ],
+    "description": "High quality accessorie from Anker with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "32GB",
+      "storage": "64GB",
+      "battery": "3882mAh"
+    },
+    "variants": [
+      {
+        "color": "Blue",
+        "price": 319449,
+        "stock": 17
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User80",
+        "rating": 3,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p081",
+    "name": "Oraimo Headphone Model 81",
+    "slug": "oraimo-headphone-81",
+    "category": "headphones",
+    "brand": "Oraimo",
+    "price": 122695,
+    "discount": 16,
+    "currency": "NGN",
+    "stock": 16,
+    "rating": 4.5,
+    "reviewsCount": 6,
+    "images": [
+      "https://picsum.photos/seed/81/500/500",
+      "https://picsum.photos/seed/181/500/500"
+    ],
+    "description": "High quality headphone from Oraimo with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "16GB",
+      "storage": "1024GB",
+      "battery": "4152mAh"
+    },
+    "variants": [
+      {
+        "color": "Blue",
+        "price": 403506,
+        "stock": 45
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User81",
+        "rating": 4,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p082",
+    "name": "Dell Laptop Model 82",
+    "slug": "dell-laptop-82",
+    "category": "laptops",
+    "brand": "Dell",
+    "price": 1077321,
+    "discount": 16,
+    "currency": "NGN",
+    "stock": 93,
+    "rating": 4.3,
+    "reviewsCount": 202,
+    "images": [
+      "https://picsum.photos/seed/82/500/500",
+      "https://picsum.photos/seed/182/500/500"
+    ],
+    "description": "High quality laptop from Dell with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "32GB",
+      "storage": "256GB",
+      "battery": "5019mAh"
+    },
+    "variants": [
+      {
+        "color": "Black",
+        "price": 611451,
+        "stock": 35
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User82",
+        "rating": 3,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p083",
+    "name": "Samsung Smartwatche Model 83",
+    "slug": "samsung-smartwatche-83",
+    "category": "smartwatches",
+    "brand": "Samsung",
+    "price": 852219,
+    "discount": 3,
+    "currency": "NGN",
+    "stock": 91,
+    "rating": 3.6,
+    "reviewsCount": 155,
+    "images": [
+      "https://picsum.photos/seed/83/500/500",
+      "https://picsum.photos/seed/183/500/500"
+    ],
+    "description": "High quality smartwatche from Samsung with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "4GB",
+      "storage": "512GB",
+      "battery": "2292mAh"
+    },
+    "variants": [
+      {
+        "color": "Blue",
+        "price": 1617458,
+        "stock": 50
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User83",
+        "rating": 3,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p084",
+    "name": "Dell Laptop Model 84",
+    "slug": "dell-laptop-84",
+    "category": "laptops",
+    "brand": "Dell",
+    "price": 295748,
+    "discount": 16,
+    "currency": "NGN",
+    "stock": 47,
+    "rating": 5.0,
+    "reviewsCount": 242,
+    "images": [
+      "https://picsum.photos/seed/84/500/500",
+      "https://picsum.photos/seed/184/500/500"
+    ],
+    "description": "High quality laptop from Dell with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "4GB",
+      "storage": "256GB",
+      "battery": "4846mAh"
+    },
+    "variants": [
+      {
+        "color": "Silver",
+        "price": 595492,
+        "stock": 1
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User84",
+        "rating": 3,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p085",
+    "name": "HP Smartwatche Model 85",
+    "slug": "hp-smartwatche-85",
+    "category": "smartwatches",
+    "brand": "HP",
+    "price": 310637,
+    "discount": 10,
+    "currency": "NGN",
+    "stock": 16,
+    "rating": 4.3,
+    "reviewsCount": 124,
+    "images": [
+      "https://picsum.photos/seed/85/500/500",
+      "https://picsum.photos/seed/185/500/500"
+    ],
+    "description": "High quality smartwatche from HP with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "32GB",
+      "storage": "64GB",
+      "battery": "2592mAh"
+    },
+    "variants": [
+      {
+        "color": "Blue",
+        "price": 1767513,
+        "stock": 35
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User85",
+        "rating": 5,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p086",
+    "name": "Lenovo Accessorie Model 86",
+    "slug": "lenovo-accessorie-86",
+    "category": "accessories",
+    "brand": "Lenovo",
+    "price": 1399250,
+    "discount": 16,
+    "currency": "NGN",
+    "stock": 59,
+    "rating": 4.6,
+    "reviewsCount": 438,
+    "images": [
+      "https://picsum.photos/seed/86/500/500",
+      "https://picsum.photos/seed/186/500/500"
+    ],
+    "description": "High quality accessorie from Lenovo with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "4GB",
+      "storage": "256GB",
+      "battery": "5466mAh"
+    },
+    "variants": [
+      {
+        "color": "Blue",
+        "price": 1067778,
+        "stock": 40
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User86",
+        "rating": 5,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p087",
+    "name": "HP Accessorie Model 87",
+    "slug": "hp-accessorie-87",
+    "category": "accessories",
+    "brand": "HP",
+    "price": 67997,
+    "discount": 4,
+    "currency": "NGN",
+    "stock": 19,
+    "rating": 4.8,
+    "reviewsCount": 480,
+    "images": [
+      "https://picsum.photos/seed/87/500/500",
+      "https://picsum.photos/seed/187/500/500"
+    ],
+    "description": "High quality accessorie from HP with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "16GB",
+      "storage": "256GB",
+      "battery": "3520mAh"
+    },
+    "variants": [
+      {
+        "color": "Blue",
+        "price": 1054278,
+        "stock": 26
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User87",
+        "rating": 4,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p088",
+    "name": "HP Headphone Model 88",
+    "slug": "hp-headphone-88",
+    "category": "headphones",
+    "brand": "HP",
+    "price": 1387707,
+    "discount": 9,
+    "currency": "NGN",
+    "stock": 69,
+    "rating": 4.2,
+    "reviewsCount": 355,
+    "images": [
+      "https://picsum.photos/seed/88/500/500",
+      "https://picsum.photos/seed/188/500/500"
+    ],
+    "description": "High quality headphone from HP with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "16GB",
+      "storage": "1024GB",
+      "battery": "2021mAh"
+    },
+    "variants": [
+      {
+        "color": "Blue",
+        "price": 1220814,
+        "stock": 35
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User88",
+        "rating": 4,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p089",
+    "name": "Apple Smartphone Model 89",
+    "slug": "apple-smartphone-89",
+    "category": "smartphones",
+    "brand": "Apple",
+    "price": 556312,
+    "discount": 17,
+    "currency": "NGN",
+    "stock": 33,
+    "rating": 3.9,
+    "reviewsCount": 433,
+    "images": [
+      "https://picsum.photos/seed/89/500/500",
+      "https://picsum.photos/seed/189/500/500"
+    ],
+    "description": "High quality smartphone from Apple with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "16GB",
+      "storage": "256GB",
+      "battery": "2076mAh"
+    },
+    "variants": [
+      {
+        "color": "Blue",
+        "price": 1146739,
+        "stock": 10
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User89",
+        "rating": 4,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p090",
+    "name": "Samsung Smartwatche Model 90",
+    "slug": "samsung-smartwatche-90",
+    "category": "smartwatches",
+    "brand": "Samsung",
+    "price": 1094655,
+    "discount": 8,
+    "currency": "NGN",
+    "stock": 10,
+    "rating": 5.0,
+    "reviewsCount": 413,
+    "images": [
+      "https://picsum.photos/seed/90/500/500",
+      "https://picsum.photos/seed/190/500/500"
+    ],
+    "description": "High quality smartwatche from Samsung with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "4GB",
+      "storage": "1024GB",
+      "battery": "3336mAh"
+    },
+    "variants": [
+      {
+        "color": "Blue",
+        "price": 566600,
+        "stock": 11
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User90",
+        "rating": 4,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p091",
+    "name": "HP Smartphone Model 91",
+    "slug": "hp-smartphone-91",
+    "category": "smartphones",
+    "brand": "HP",
+    "price": 986528,
+    "discount": 4,
+    "currency": "NGN",
+    "stock": 50,
+    "rating": 4.2,
+    "reviewsCount": 55,
+    "images": [
+      "https://picsum.photos/seed/91/500/500",
+      "https://picsum.photos/seed/191/500/500"
+    ],
+    "description": "High quality smartphone from HP with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "8GB",
+      "storage": "1024GB",
+      "battery": "5579mAh"
+    },
+    "variants": [
+      {
+        "color": "Black",
+        "price": 289559,
+        "stock": 31
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User91",
+        "rating": 4,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p092",
+    "name": "Apple Headphone Model 92",
+    "slug": "apple-headphone-92",
+    "category": "headphones",
+    "brand": "Apple",
+    "price": 735491,
+    "discount": 13,
+    "currency": "NGN",
+    "stock": 7,
+    "rating": 4.5,
+    "reviewsCount": 486,
+    "images": [
+      "https://picsum.photos/seed/92/500/500",
+      "https://picsum.photos/seed/192/500/500"
+    ],
+    "description": "High quality headphone from Apple with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "16GB",
+      "storage": "64GB",
+      "battery": "3846mAh"
+    },
+    "variants": [
+      {
+        "color": "Silver",
+        "price": 1513115,
+        "stock": 18
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User92",
+        "rating": 4,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p093",
+    "name": "Anker Headphone Model 93",
+    "slug": "anker-headphone-93",
+    "category": "headphones",
+    "brand": "Anker",
+    "price": 301998,
+    "discount": 19,
+    "currency": "NGN",
+    "stock": 44,
+    "rating": 3.6,
+    "reviewsCount": 323,
+    "images": [
+      "https://picsum.photos/seed/93/500/500",
+      "https://picsum.photos/seed/193/500/500"
+    ],
+    "description": "High quality headphone from Anker with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "4GB",
+      "storage": "512GB",
+      "battery": "2852mAh"
+    },
+    "variants": [
+      {
+        "color": "Blue",
+        "price": 1583572,
+        "stock": 10
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User93",
+        "rating": 5,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p094",
+    "name": "Dell Accessorie Model 94",
+    "slug": "dell-accessorie-94",
+    "category": "accessories",
+    "brand": "Dell",
+    "price": 1805588,
+    "discount": 4,
+    "currency": "NGN",
+    "stock": 27,
+    "rating": 3.7,
+    "reviewsCount": 439,
+    "images": [
+      "https://picsum.photos/seed/94/500/500",
+      "https://picsum.photos/seed/194/500/500"
+    ],
+    "description": "High quality accessorie from Dell with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "8GB",
+      "storage": "64GB",
+      "battery": "2829mAh"
+    },
+    "variants": [
+      {
+        "color": "Blue",
+        "price": 1064152,
+        "stock": 32
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User94",
+        "rating": 3,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p095",
+    "name": "Oraimo Accessorie Model 95",
+    "slug": "oraimo-accessorie-95",
+    "category": "accessories",
+    "brand": "Oraimo",
+    "price": 1141894,
+    "discount": 10,
+    "currency": "NGN",
+    "stock": 52,
+    "rating": 3.6,
+    "reviewsCount": 194,
+    "images": [
+      "https://picsum.photos/seed/95/500/500",
+      "https://picsum.photos/seed/195/500/500"
+    ],
+    "description": "High quality accessorie from Oraimo with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "32GB",
+      "storage": "256GB",
+      "battery": "3507mAh"
+    },
+    "variants": [
+      {
+        "color": "Black",
+        "price": 557947,
+        "stock": 8
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User95",
+        "rating": 4,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p096",
+    "name": "Anker Accessorie Model 96",
+    "slug": "anker-accessorie-96",
+    "category": "accessories",
+    "brand": "Anker",
+    "price": 620819,
+    "discount": 13,
+    "currency": "NGN",
+    "stock": 35,
+    "rating": 4.6,
+    "reviewsCount": 30,
+    "images": [
+      "https://picsum.photos/seed/96/500/500",
+      "https://picsum.photos/seed/196/500/500"
+    ],
+    "description": "High quality accessorie from Anker with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "16GB",
+      "storage": "256GB",
+      "battery": "3132mAh"
+    },
+    "variants": [
+      {
+        "color": "Black",
+        "price": 698351,
+        "stock": 43
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User96",
+        "rating": 3,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p097",
+    "name": "Dell Laptop Model 97",
+    "slug": "dell-laptop-97",
+    "category": "laptops",
+    "brand": "Dell",
+    "price": 1457759,
+    "discount": 12,
+    "currency": "NGN",
+    "stock": 53,
+    "rating": 3.9,
+    "reviewsCount": 317,
+    "images": [
+      "https://picsum.photos/seed/97/500/500",
+      "https://picsum.photos/seed/197/500/500"
+    ],
+    "description": "High quality laptop from Dell with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "32GB",
+      "storage": "64GB",
+      "battery": "4121mAh"
+    },
+    "variants": [
+      {
+        "color": "Black",
+        "price": 1471041,
+        "stock": 21
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User97",
+        "rating": 5,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p098",
+    "name": "Apple Smartwatche Model 98",
+    "slug": "apple-smartwatche-98",
+    "category": "smartwatches",
+    "brand": "Apple",
+    "price": 1527364,
+    "discount": 17,
+    "currency": "NGN",
+    "stock": 1,
+    "rating": 4.1,
+    "reviewsCount": 386,
+    "images": [
+      "https://picsum.photos/seed/98/500/500",
+      "https://picsum.photos/seed/198/500/500"
+    ],
+    "description": "High quality smartwatche from Apple with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "16GB",
+      "storage": "256GB",
+      "battery": "5260mAh"
+    },
+    "variants": [
+      {
+        "color": "Black",
+        "price": 1298483,
+        "stock": 20
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User98",
+        "rating": 3,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p099",
+    "name": "Apple Headphone Model 99",
+    "slug": "apple-headphone-99",
+    "category": "headphones",
+    "brand": "Apple",
+    "price": 736020,
+    "discount": 9,
+    "currency": "NGN",
+    "stock": 35,
+    "rating": 3.6,
+    "reviewsCount": 57,
+    "images": [
+      "https://picsum.photos/seed/99/500/500",
+      "https://picsum.photos/seed/199/500/500"
+    ],
+    "description": "High quality headphone from Apple with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "32GB",
+      "storage": "64GB",
+      "battery": "4048mAh"
+    },
+    "variants": [
+      {
+        "color": "Silver",
+        "price": 1540775,
+        "stock": 23
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User99",
+        "rating": 4,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  },
+  {
+    "id": "p100",
+    "name": "Oraimo Smartwatche Model 100",
+    "slug": "oraimo-smartwatche-100",
+    "category": "smartwatches",
+    "brand": "Oraimo",
+    "price": 1894171,
+    "discount": 18,
+    "currency": "NGN",
+    "stock": 4,
+    "rating": 4.5,
+    "reviewsCount": 411,
+    "images": [
+      "https://picsum.photos/seed/100/500/500",
+      "https://picsum.photos/seed/200/500/500"
+    ],
+    "description": "High quality smartwatche from Oraimo with advanced features.",
+    "features": [
+      "High performance",
+      "Durable build",
+      "Modern design"
+    ],
+    "specs": {
+      "processor": "Latest Gen",
+      "ram": "8GB",
+      "storage": "256GB",
+      "battery": "3215mAh"
+    },
+    "variants": [
+      {
+        "color": "Blue",
+        "price": 960161,
+        "stock": 41
+      }
+    ],
+    "reviews": [
+      {
+        "user": "User100",
+        "rating": 5,
+        "comment": "Great product!",
+        "date": "2026-05-04"
+      }
+    ],
+    "createdAt": "2026-05-04"
+  }
+]
